@@ -1,0 +1,15 @@
+<api>
+  <jcw-types>
+    <type name="MainActivity" package="crc644bcb5ba3305eaa80" application_java_class="android.app.Application" mono_runtime_initialization="mono.MonoPackageManager.LoadApplication (context);" extends_type="crc6488302ad6e9e4df1a.MauiAppCompatActivity" partial_assembly_qualified_name="Consumo_de_combustible.MainActivity, Consumo_de_combustible">
+      <constructors>
+        <constructor name="MainActivity" method="n_.ctor:()V:" jni_signature="()V" managed_parameters="" retval="void" is_dynamically_registered="True" />
+        <constructor name="MainActivity" method="n_.ctor:(I)V:" jni_signature="(I)V" managed_parameters="System.Int32, System.Private.CoreLib" params="int p0" retval="void" is_dynamically_registered="True" super_call="p0" activate_call="p0" />
+      </constructors>
+    </type>
+    <type name="MainApplication" package="crc644bcb5ba3305eaa80" application_java_class="android.app.Application" mono_runtime_initialization="mono.MonoPackageManager.LoadApplication (context);" extends_type="crc6488302ad6e9e4df1a.MauiApplication" is_application="True" partial_assembly_qualified_name="Consumo_de_combustible.MainApplication, Consumo_de_combustible" application_constructor="MainApplication" />
+  </jcw-types>
+  <acw-types partial-assembly-name="Consumo_de_combustible" module-name="Consumo_de_combustible.dll">
+    <type assembly-qualified-name="Consumo_de_combustible.MainActivity, Consumo_de_combustible, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" compat-jni-name="consumo_de_combustible.MainActivity" java-key="crc644bcb5ba3305eaa80.MainActivity" managed-key="Consumo_de_combustible.MainActivity" partial-assembly-qualified-name="Consumo_de_combustible.MainActivity, Consumo_de_combustible" />
+    <type assembly-qualified-name="Consumo_de_combustible.MainApplication, Consumo_de_combustible, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" compat-jni-name="consumo_de_combustible.MainApplication" java-key="crc644bcb5ba3305eaa80.MainApplication" managed-key="Consumo_de_combustible.MainApplication" partial-assembly-qualified-name="Consumo_de_combustible.MainApplication, Consumo_de_combustible" />
+  </acw-types>
+</api>

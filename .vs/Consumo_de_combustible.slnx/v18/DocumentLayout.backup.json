@@ -1,0 +1,201 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\CharlySayan\\source\\repos\\Consumo_de_combustible\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\CharlySayan\\source\\repos\\Consumo_de_combustible\\\u0060Consumo_de_combustible\\Views\\ConsumoPage.xaml.cs\u0060||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:\u0060Consumo_de_combustible\\Views\\ConsumoPage.xaml.cs\u0060||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\CharlySayan\\.copilot\\plans\\plan-cs0111-el-tipo-consumopage-ya-define-un-miembro-denominado-consumopage-con-los-m.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}|MarkdownSecurePreview"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D62E5D14-04BD-40F8-A098-642A11DEDA95}|Consumo_de_combustible\\Consumo_de_combustible.csproj|c:\\users\\charlysayan\\source\\repos\\consumo_de_combustible\\consumo_de_combustible\\viewmodels\\consumoviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D62E5D14-04BD-40F8-A098-642A11DEDA95}|Consumo_de_combustible\\Consumo_de_combustible.csproj|solutionrelative:consumo_de_combustible\\viewmodels\\consumoviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D62E5D14-04BD-40F8-A098-642A11DEDA95}|Consumo_de_combustible\\Consumo_de_combustible.csproj|c:\\users\\charlysayan\\source\\repos\\consumo_de_combustible\\consumo_de_combustible\\models\\consumomodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D62E5D14-04BD-40F8-A098-642A11DEDA95}|Consumo_de_combustible\\Consumo_de_combustible.csproj|solutionrelative:consumo_de_combustible\\models\\consumomodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D62E5D14-04BD-40F8-A098-642A11DEDA95}|Consumo_de_combustible\\Consumo_de_combustible.csproj|c:\\users\\charlysayan\\source\\repos\\consumo_de_combustible\\consumo_de_combustible\\views\\consumopage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D62E5D14-04BD-40F8-A098-642A11DEDA95}|Consumo_de_combustible\\Consumo_de_combustible.csproj|solutionrelative:consumo_de_combustible\\views\\consumopage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D62E5D14-04BD-40F8-A098-642A11DEDA95}|Consumo_de_combustible\\Consumo_de_combustible.csproj|c:\\users\\charlysayan\\source\\repos\\consumo_de_combustible\\consumo_de_combustible\\views\\consumopage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D62E5D14-04BD-40F8-A098-642A11DEDA95}|Consumo_de_combustible\\Consumo_de_combustible.csproj|solutionrelative:consumo_de_combustible\\views\\consumopage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\CharlySayan\\.copilot\\plans\\plan-cs0103-initializecomponent-no-existe-en-el-contexto.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}|MarkdownSecurePreview"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\CharlySayan\\.copilot\\plans\\plan-reparar-errores-xaml-de-consumopage.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}|MarkdownSecurePreview"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\CharlySayan\\source\\repos\\Consumo_de_combustible\\.github\\copilot-instructions.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:.github\\copilot-instructions.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D62E5D14-04BD-40F8-A098-642A11DEDA95}|Consumo_de_combustible\\Consumo_de_combustible.csproj|c:\\users\\charlysayan\\source\\repos\\consumo_de_combustible\\consumo_de_combustible\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D62E5D14-04BD-40F8-A098-642A11DEDA95}|Consumo_de_combustible\\Consumo_de_combustible.csproj|solutionrelative:consumo_de_combustible\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D62E5D14-04BD-40F8-A098-642A11DEDA95}|Consumo_de_combustible\\Consumo_de_combustible.csproj|c:\\users\\charlysayan\\source\\repos\\consumo_de_combustible\\consumo_de_combustible\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D62E5D14-04BD-40F8-A098-642A11DEDA95}|Consumo_de_combustible\\Consumo_de_combustible.csproj|solutionrelative:consumo_de_combustible\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "plan-cs0111-el-tipo-consumopage-ya-define-un-miembro-denominado-consumopage-con-los-m.md [Versi\u00F3n preliminar]",
+              "DocumentMoniker": "C:\\Users\\CharlySayan\\.copilot\\plans\\plan-cs0111-el-tipo-consumopage-ya-define-un-miembro-denominado-consumopage-con-los-m.md",
+              "RelativeDocumentMoniker": "..\\..\\..\\.copilot\\plans\\plan-cs0111-el-tipo-consumopage-ya-define-un-miembro-denominado-consumopage-con-los-m.md",
+              "ToolTip": "C:\\Users\\CharlySayan\\.copilot\\plans\\plan-cs0111-el-tipo-consumopage-ya-define-un-miembro-denominado-consumopage-con-los-m.md [Versi\u00F3n preliminar]",
+              "RelativeToolTip": "..\\..\\..\\.copilot\\plans\\plan-cs0111-el-tipo-consumopage-ya-define-un-miembro-denominado-consumopage-con-los-m.md [Versi\u00F3n preliminar]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-11-27T01:52:01.279Z",
+              "EditorCaption": " [Versi\u00F3n preliminar]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ConsumoPage.xaml.cs\u0060",
+              "DocumentMoniker": "C:\\Users\\CharlySayan\\source\\repos\\Consumo_de_combustible\\\u0060Consumo_de_combustible\\Views\\ConsumoPage.xaml.cs\u0060",
+              "RelativeDocumentMoniker": "\u0060Consumo_de_combustible\\Views\\ConsumoPage.xaml.cs\u0060",
+              "ToolTip": "C:\\Users\\CharlySayan\\source\\repos\\Consumo_de_combustible\\\u0060Consumo_de_combustible\\Views\\ConsumoPage.xaml.cs\u0060",
+              "RelativeToolTip": "\u0060Consumo_de_combustible\\Views\\ConsumoPage.xaml.cs\u0060",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-11-27T01:50:11.844Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ConsumoPage.xaml",
+              "DocumentMoniker": "C:\\Users\\CharlySayan\\source\\repos\\Consumo_de_combustible\\Consumo_de_combustible\\Views\\ConsumoPage.xaml",
+              "RelativeDocumentMoniker": "Consumo_de_combustible\\Views\\ConsumoPage.xaml",
+              "ToolTip": "C:\\Users\\CharlySayan\\source\\repos\\Consumo_de_combustible\\Consumo_de_combustible\\Views\\ConsumoPage.xaml",
+              "RelativeToolTip": "Consumo_de_combustible\\Views\\ConsumoPage.xaml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-27T01:49:56.391Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "plan-cs0103-initializecomponent-no-existe-en-el-contexto.md [Versi\u00F3n preliminar]",
+              "DocumentMoniker": "C:\\Users\\CharlySayan\\.copilot\\plans\\plan-cs0103-initializecomponent-no-existe-en-el-contexto.md",
+              "RelativeDocumentMoniker": "..\\..\\..\\.copilot\\plans\\plan-cs0103-initializecomponent-no-existe-en-el-contexto.md",
+              "ToolTip": "C:\\Users\\CharlySayan\\.copilot\\plans\\plan-cs0103-initializecomponent-no-existe-en-el-contexto.md [Versi\u00F3n preliminar]",
+              "RelativeToolTip": "..\\..\\..\\.copilot\\plans\\plan-cs0103-initializecomponent-no-existe-en-el-contexto.md [Versi\u00F3n preliminar]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-11-27T01:48:37.905Z",
+              "EditorCaption": " [Versi\u00F3n preliminar]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ConsumoPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\CharlySayan\\source\\repos\\Consumo_de_combustible\\Consumo_de_combustible\\Views\\ConsumoPage.xaml.cs",
+              "RelativeDocumentMoniker": "Consumo_de_combustible\\Views\\ConsumoPage.xaml.cs",
+              "ToolTip": "C:\\Users\\CharlySayan\\source\\repos\\Consumo_de_combustible\\Consumo_de_combustible\\Views\\ConsumoPage.xaml.cs",
+              "RelativeToolTip": "Consumo_de_combustible\\Views\\ConsumoPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T01:47:47.227Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "plan-reparar-errores-xaml-de-consumopage.md [Versi\u00F3n preliminar]",
+              "DocumentMoniker": "C:\\Users\\CharlySayan\\.copilot\\plans\\plan-reparar-errores-xaml-de-consumopage.md",
+              "RelativeDocumentMoniker": "..\\..\\..\\.copilot\\plans\\plan-reparar-errores-xaml-de-consumopage.md",
+              "ToolTip": "C:\\Users\\CharlySayan\\.copilot\\plans\\plan-reparar-errores-xaml-de-consumopage.md [Versi\u00F3n preliminar]",
+              "RelativeToolTip": "..\\..\\..\\.copilot\\plans\\plan-reparar-errores-xaml-de-consumopage.md [Versi\u00F3n preliminar]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-11-27T01:46:51.284Z",
+              "EditorCaption": " [Versi\u00F3n preliminar]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "copilot-instructions.md",
+              "DocumentMoniker": "C:\\Users\\CharlySayan\\source\\repos\\Consumo_de_combustible\\.github\\copilot-instructions.md",
+              "RelativeDocumentMoniker": ".github\\copilot-instructions.md",
+              "ToolTip": "C:\\Users\\CharlySayan\\source\\repos\\Consumo_de_combustible\\.github\\copilot-instructions.md",
+              "RelativeToolTip": ".github\\copilot-instructions.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-11-27T01:43:53.435Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\CharlySayan\\source\\repos\\Consumo_de_combustible\\Consumo_de_combustible\\App.xaml.cs",
+              "RelativeDocumentMoniker": "Consumo_de_combustible\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\CharlySayan\\source\\repos\\Consumo_de_combustible\\Consumo_de_combustible\\App.xaml.cs",
+              "RelativeToolTip": "Consumo_de_combustible\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T01:41:26.299Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\CharlySayan\\source\\repos\\Consumo_de_combustible\\Consumo_de_combustible\\App.xaml",
+              "RelativeDocumentMoniker": "Consumo_de_combustible\\App.xaml",
+              "ToolTip": "C:\\Users\\CharlySayan\\source\\repos\\Consumo_de_combustible\\Consumo_de_combustible\\App.xaml",
+              "RelativeToolTip": "Consumo_de_combustible\\App.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-27T01:41:22.558Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ConsumoViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\CharlySayan\\source\\repos\\Consumo_de_combustible\\Consumo_de_combustible\\ViewModels\\ConsumoViewModel.cs",
+              "RelativeDocumentMoniker": "Consumo_de_combustible\\ViewModels\\ConsumoViewModel.cs",
+              "ToolTip": "C:\\Users\\CharlySayan\\source\\repos\\Consumo_de_combustible\\Consumo_de_combustible\\ViewModels\\ConsumoViewModel.cs",
+              "RelativeToolTip": "Consumo_de_combustible\\ViewModels\\ConsumoViewModel.cs",
+              "ViewState": "AgIAAH8AAAAAAAAAAAAuwJAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T01:38:12.647Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ConsumoModel.cs",
+              "DocumentMoniker": "C:\\Users\\CharlySayan\\source\\repos\\Consumo_de_combustible\\Consumo_de_combustible\\Models\\ConsumoModel.cs",
+              "RelativeDocumentMoniker": "Consumo_de_combustible\\Models\\ConsumoModel.cs",
+              "ToolTip": "C:\\Users\\CharlySayan\\source\\repos\\Consumo_de_combustible\\Consumo_de_combustible\\Models\\ConsumoModel.cs",
+              "RelativeToolTip": "Consumo_de_combustible\\Models\\ConsumoModel.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAA4wCIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T01:38:02.23Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

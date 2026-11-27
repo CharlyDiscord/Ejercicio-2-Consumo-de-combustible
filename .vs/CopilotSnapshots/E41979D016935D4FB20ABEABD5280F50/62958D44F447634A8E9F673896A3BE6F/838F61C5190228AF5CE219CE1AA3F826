@@ -1,0 +1,80 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:vm="clr-namespace:ConsumoCombustible.ViewModels"
+    x:Class="ConsumoCombustible.Views.ConsumoPage"
+    Title="Consumo de combustible">
+
+    <ContentPage.BindingContext>
+        <vm:ConsumoViewModel />
+    </ContentPage.BindingContext>
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="25"
+            Spacing="18"
+            VerticalOptions="Center">
+
+            <Label
+                Text="Consumo de combustible"
+                FontSize="26"
+                FontAttributes="Bold"
+                HorizontalOptions="Center" />
+
+            <Label
+                Text="Kilómetros recorridos"
+                FontSize="16" />
+
+            <Entry
+                Placeholder="Ejemplo: 300"
+                Keyboard="Numeric"
+                Text="{Binding Kilometros}" />
+
+            <Label
+                Text="Litros consumidos"
+                FontSize="16" />
+
+            <Entry
+                Placeholder="Ejemplo: 20"
+                Keyboard="Numeric"
+                Text="{Binding Litros}" />
+
+            <Button
+                Text="Calcular rendimiento"
+                Command="{Binding CalcularCommand}"
+                BackgroundColor="#2563EB"
+                TextColor="White"
+                CornerRadius="10"
+                HeightRequest="50" />
+
+            <Label
+                Text="Resultado"
+                FontSize="20"
+                FontAttributes="Bold"
+                HorizontalOptions="Center" />
+
+            <Label
+                Text="{Binding Rendimiento}"
+                FontSize="28"
+                FontAttributes="Bold"
+                HorizontalOptions="Center"
+                TextColor="#2563EB" />
+
+            <Label
+                Text="{Binding Nivel, StringFormat='Nivel: {0}'}"
+                FontSize="22"
+                HorizontalOptions="Center" />
+
+            <Label
+                Text="{Binding Mensaje}"
+                FontSize="15"
+                TextColor="Red"
+                HorizontalOptions="Center"
+                HorizontalTextAlignment="Center" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

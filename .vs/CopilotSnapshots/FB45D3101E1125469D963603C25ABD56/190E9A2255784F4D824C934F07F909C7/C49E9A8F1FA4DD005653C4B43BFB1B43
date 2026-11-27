@@ -1,0 +1,14 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Text;
+
+namespace Consumo_de_combustible.Views
+{
+    public partial class ConsumoPage : ContentPage
+    {
+        public ConsumoPage()
+        {
+            InitializeComponent();
+        }
+    }
+}
